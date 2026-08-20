@@ -280,23 +280,6 @@ A complete project demonstration with voice explanation is available here:
 
 **Video Link:**
 `https://drive.google.com/file/d/1_6DTIZsUBlYR5e88r-M7ne6v1DSvSvtb/view?usp=drive_link`
-
-The video demonstrates:
-
-* Project introduction
-* Database and tables
-* User registration
-* User login
-* Blog creation
-* Blog search
-* Blog update
-* Blog deletion
-* Admin login
-* User activation/deactivation
-* User deletion
-* Blog management
-* Logout
-
 ---
 
 ## 👩‍💻 Author
