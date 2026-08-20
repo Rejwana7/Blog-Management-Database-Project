@@ -278,9 +278,8 @@ node_modules/
 
 A complete project demonstration with voice explanation is available here:
 
-**Video Link:**
-`https://drive.google.com/file/d/1_6DTIZsUBlYR5e88r-M7ne6v1DSvSvtb/view?usp=drive_link`
----
+**Video Link:**  
+[Watch Project Demonstration Video](https://drive.google.com/file/d/1_6DTIZsUBlYR5e88r-M7ne6v1DSvSvtb/view?usp=sharing)
 
 ## 👩‍💻 Author
 
